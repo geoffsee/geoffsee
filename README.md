@@ -1,8 +1,8 @@
-![Stats](/github-metrics.svg?v=154povvf)
+![Stats](/github-metrics.svg?v=20pn19nf)
 
 [Website](https://geoff.seemueller.io) | [Status](https://status.geoffsee.com)
 
-#### Project Showcase
+#### My Projects
 | Project | Recommended Tagline | Alternatives |
 |---------|---------------------|-------------|
 | **[di-framework](https://github.com/di-framework)** | Zero-dependency TypeScript DI with a full modular ecosystem for HTTP, GraphQL, events, auth, and more. | Adaptive, type-safe TypeScript framework: lightweight dependency injection and batteries-included packages — zero runtime dependencies. <br> Lightweight decorator-driven TypeScript framework that wires services and ships HTTP, GraphQL, auth, and RPC. |
@@ -16,5 +16,5 @@
 | **[wasm-pqc-subtle](https://github.com/geoffsee/wasm-pqc-subtle)** | Portable post-quantum cryptography library for WebAssembly. | PQC primitives that run anywhere WebAssembly does. <br> SubtleCrypto-style post-quantum operations compiled to WASM. |
 | **[wasm-similarity](https://github.com/geoffsee/wasm-similarity)** | WebAssembly library for fast vector similarity metrics. | Compute dot-product and similarity scores efficiently in WASM. <br> Lightweight vector similarity functions for browser and edge environments. |
 | **[interplanetary-sdk](https://github.com/geoffsee/interplanetary-sdk)** | Rust library for delay-tolerant networking. | DTN protocol tools for intermittent, deep-space, and disrupted networks. <br> Delay-tolerant networking primitives for aerospace and challenged environments. |
-
+| **[terella-project](https://github.com/terella-project)** | Long-horizon agents coordinating high-consequence workflows across desktop, CLI, web, and CI. | Repeatable agent workflows for high-stakes software systems. <br> Long-horizon agents for identity, payments, clinical, and production operations. |
 > Happy hacking.
