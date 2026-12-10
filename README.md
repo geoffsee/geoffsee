@@ -1,4 +1,4 @@
-![Stats](/github-metrics.svg?v=uyir3fjp)
+![Stats](/github-metrics.svg?v=j9pm8169)
 
 [Website](https://geoff.seemueller.io) | [Status](https://status.geoffsee.com)
 
