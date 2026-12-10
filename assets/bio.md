@@ -2,7 +2,7 @@
 
 #### My Projects
 | Project | Function | Description |
-|---------|---------------------|-------------|
+|---------|----------|-------------|
 | **[di-framework](https://github.com/di-framework)** | Zero-dependency TypeScript DI with a full modular ecosystem for HTTP, GraphQL, events, auth, and more. | Adaptive, type-safe TypeScript framework: lightweight dependency injection and batteries-included packages — zero runtime dependencies. <br> Lightweight decorator-driven TypeScript framework that wires services and ships HTTP, GraphQL, auth, and RPC. |
 | **[heimsbru](https://github.com/heimsbru)** | Rust-native Kubernetes distribution: unified runtime from API server to kubelet. | Hardened, daemonless Kubernetes and OCI tools built in Rust. <br> Lightweight Kubernetes runtime in pure Rust for secure, efficient clusters. |
 | **[muxox](https://github.com/geoffsee/muxox)** | One terminal to start, monitor, and control all your development services. | TUI process orchestrator with live logs, status, and agent MCP access. <br> Orchestrate every local service from a single terminal — with isolation and agent controls. |
@@ -14,7 +14,7 @@
 | **[wasm-pqc-subtle](https://github.com/geoffsee/wasm-pqc-subtle)** | Portable post-quantum cryptography library for WebAssembly. | PQC primitives that run anywhere WebAssembly does. <br> SubtleCrypto-style post-quantum operations compiled to WASM. |
 | **[wasm-similarity](https://github.com/geoffsee/wasm-similarity)** | WebAssembly library for fast vector similarity metrics. | Compute dot-product and similarity scores efficiently in WASM. <br> Lightweight vector similarity functions for browser and edge environments. |
 | **[interplanetary-sdk](https://github.com/geoffsee/interplanetary-sdk)** | Rust library for delay-tolerant networking. | DTN protocol tools for intermittent, deep-space, and disrupted networks. <br> Delay-tolerant networking primitives for aerospace and challenged environments. |
-| **[terella-project](https://github.com/terella-project)** | Long-horizon agents that live in version control; coordinating precision workflows|
+| **[terella-project](https://github.com/terella-project)** | Long-horizon agents coordinating high-consequence workflows across desktop, CLI, web, and CI. | Repeatable agent workflows for high-stakes software systems. <br> Long-horizon agents for identity, payments, clinical, and production operations. |
 
 ### Evolution
 
@@ -128,5 +128,6 @@ flowchart TD
     class O6,R1,A,B,C nco
     class D,E,R2,S1,Q1,T1,F,G officer
     class H,I,R3,R4,T2,Q2,Q3,Q4,U1,J,K,L,M,V1,V2,V3 command
-    ```
+```
+
 > Happy hacking.
