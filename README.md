@@ -1,4 +1,4 @@
-![Stats](/github-metrics.svg?v=5rbguoet)
+![Stats](/github-metrics.svg?v=1mk7ewdp)
 
 [Website](https://geoff.seemueller.io) | [Status](https://status.geoffsee.com)
 
@@ -35,7 +35,6 @@
 }}%%
 flowchart TD
     %% Foundations
-    N0["2012 · Audio Engineering & Sound Design"]
     N1["2013 · Radio Repairman"]
     N2["2014 · Tactical Communications"]
     N3["2014 · Air-Gapped Networks"]
@@ -89,7 +88,7 @@ flowchart TD
     V3["2026 · Multi-Tenant Fleet Operations"]
 
     %% Primary spine
-    N0 --> N1 --> N2 --> N3 --> P1 --> P2 --> P3 --> P4 --> P5 --> O1 --> O2
+    N1 --> N2 --> N3 --> P1 --> P2 --> P3 --> P4 --> P5 --> O1 --> O2
 
     %% 2023 pathways
     O1 --> O3 --> O5
@@ -126,7 +125,7 @@ flowchart TD
     classDef officer fill:#2a2f1e,stroke:#8b7355,stroke-width:2.5px,color:#f5f0e6
     classDef command fill:#1a1f14,stroke:#b8860b,stroke-width:3px,color:#ffffff,font-weight:bold
 
-    class N0,N1,N2,N3,P1,P2,P3,P4,P5,O1,O2 enlisted
+    class N1,N2,N3,P1,P2,P3,P4,P5,O1,O2 enlisted
     class O3,O4a,O4b,O5 field
     class O6,R1,A,B,C nco
     class D,E,R2,S1,Q1,T1,F,G officer
